@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local data artifacts (do not commit)
+B0005.csv
+nasa-battery-dataset/
+
+# Generated figures
+*_plot.png
+v5_shap_plot.png
+
+# Reports (commit metrics by default)
+# reports/
+

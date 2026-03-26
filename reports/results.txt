@@ -1,0 +1,48 @@
+v1
+
+V1 Battery Capacity Regression (XGBoost)
+Rows used: 168 (after dropping NaNs)
+Train rows: 134 | Test rows: 34
+RMSE: 0.014773
+MAE:  0.011193
+
+===============================================================================================================
+v2
+
+V2 Battery Capacity Regression (Chronological Split, No Shuffle)
+Rows used: 168 (after dropping NaNs)
+Train cycles: 1..418 (117 rows)
+Test cycles:  422..613 (51 rows)
+RMSE: 0.098234
+MAE:  0.089888
+
+===============================================================================================================
+v3
+
+V3 Battery Capacity Regression (Signal Smoothing + Chronological Split)
+Rows used: 168 (after dropping NaNs and grouping by cycle)
+Smoothing: moving average window=5
+Train cycles: 1..418 (117 rows)
+Test cycles:  422..613 (51 rows)
+RMSE (smoothed): 0.103144
+MAE  (smoothed): 0.095097
+
+===============================================================================================================
+v4
+
+V4 Battery Capacity Regression (Physics-Informed Features + Chronological Split)
+Rows used: 164 (after rolling feature NaN drops)
+Target: smoothed_capacity (moving average window=5)
+Train cycles: 9..422 (114 rows)
+Test cycles:  426..613 (50 rows)
+RMSE (smoothed): 0.101083
+MAE  (smoothed): 0.093165
+
+===============================================================================================================
+v5
+
+V5 Battery Capacity Regression (Physics Features + SHAP Explainability)
+Rows used: 164 (after rolling feature NaN drops)
+Target: smoothed_capacity (moving average window=5)
+RMSE (smoothed): 0.101083
+MAE  (smoothed): 0.093165
